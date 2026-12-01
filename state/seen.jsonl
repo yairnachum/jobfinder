@@ -5787,5 +5787,39 @@
 {"uid": "c93a4fca753b0886284cfa010cd18eda5f2e2d28", "first_seen": 1796079402.8737729, "company": "ServiceNow", "title": "Sr. Customer Success Executive"}
 {"uid": "4ae4a5f13713ce97076c5ad42d6e261d16274cf6", "first_seen": 1796079402.8753667, "company": "TRIGO", "title": "Chargé de Recrutement H/F"}
 {"uid": "bbb18f704afd248eaca6f3c5b7d85f7d72462363", "first_seen": 1796079402.8757205, "company": "NVIDIA", "title": "Senior GPU Architect, Deep Learning"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1796079402.890824}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1796079402.890829}
+{"uid": "6df5b743c770bd597a9f9f59cb073cd6ad29e1e8", "first_seen": 1796124901.4731739, "company": "Earnix", "title": "Graphic Designer"}
+{"uid": "588680fcd8add44dff1ceea4a93dd3e53f47ab35", "first_seen": 1796124901.473427, "company": "OX Security", "title": "AE Sales Associate - CA"}
+{"uid": "e482ad232b2848b5ab6dba1cae622d781a2c59a6", "first_seen": 1796124901.4738123, "company": "Silverfort", "title": "Regional Sales Manager, Philadelphia"}
+{"uid": "8c77360745f5891387909ba19381836c90a0f252", "first_seen": 1796124901.4743059, "company": "Abnormal", "title": "SDR Manager - APJ"}
+{"uid": "f39c44811cae679916c735912c8b946d76e6ebf5", "first_seen": 1796124901.474309, "company": "Abnormal", "title": "SDR Manager - APJ"}
+{"uid": "e0eb82211a04f40f87e5dd1ec924a775578520c0", "first_seen": 1796124901.4743116, "company": "Abnormal", "title": "Senior Customer Success Manager"}
+{"uid": "8b0c248b0d46aaae648dae62613d56ce46f67c16", "first_seen": 1796124901.4743147, "company": "Abnormal", "title": "Senior Customer Success Manager"}
+{"uid": "018c570e032a41f7a4cefec3390d80f464eb5e78", "first_seen": 1796124901.475968, "company": "Gong.io", "title": "Senior Detection & Response Engineer "}
+{"uid": "1540c5127939dde2449ef6c27447d69a818e27d2", "first_seen": 1796124901.4762135, "company": "JFrog", "title": " IS Business Analyst "}
+{"uid": "596ffb41ac44e600826ca93374e6f6a9c0cdc924", "first_seen": 1796124901.4763956, "company": "New Relic", "title": "Account Executive - Enterprise Sales"}
+{"uid": "2f0d6da3e83e22ea8b36018e8226fb56778ce158", "first_seen": 1796124901.476399, "company": "New Relic", "title": "Account Executive - Enterprise Sales"}
+{"uid": "709319d46df56245c53f853bcb3c77593fd1053d", "first_seen": 1796124901.4766047, "company": "NICE", "title": "Partner Success Manager, Technical Lead - German Speaking"}
+{"uid": "5ab94315c3cb55726c3a916d65d6ff1ccc53c315", "first_seen": 1796124901.4766352, "company": "NICE", "title": "Sales Development Representative, CX"}
+{"uid": "aeeab3f40064c308a1586c7e1480dcafd0e91deb", "first_seen": 1796124901.4766695, "company": "NICE", "title": "Senior DevOps Engineer"}
+{"uid": "ae396666473e524c5b314f1bc790f3ec32fdcb3b", "first_seen": 1796124901.4776006, "company": "SolarWinds", "title": "Integrations Architect, Enterprise Applications"}
+{"uid": "eee0b121314957494485304994a28f88854bad7e", "first_seen": 1796124901.47865, "company": "Wiz, Inc.", "title": "Senior Support Systems Engineer"}
+{"uid": "a360012f0a76d78d4a9f2b20d1a54ca89bfa9098", "first_seen": 1796124901.4787483, "company": "Yotpo", "title": "Upmarket Customer Success Manager "}
+{"uid": "fe1093878d011b835b6bde6d6f01adc822cd7540", "first_seen": 1796124901.4787784, "company": "Zscaler", "title": " Account Executive - Enterprise"}
+{"uid": "7fc7c9fbb9520493b78ae41329955c3bafb72b4d", "first_seen": 1796124901.4788268, "company": "Zscaler", "title": "Account Executive - Public Sector"}
+{"uid": "410d9ed7a0fe975cbd0761cc1b6707433520d65c", "first_seen": 1796124901.4789314, "company": "Zscaler", "title": "Global Escalation Specialist - ZTB & ZTC"}
+{"uid": "67d3d3bb6d84438330b9263b3645bf5ea8569c6f", "first_seen": 1796124901.4789836, "company": "Zscaler", "title": "Principal DevOps Engineer"}
+{"uid": "58e1910ca06a13a9d1fcbbd23c9c360e21147c25", "first_seen": 1796124901.4789934, "company": "Zscaler", "title": "Principal Machine Learning Engineer"}
+{"uid": "542a059c49d83b1bc7b884aa8e63439a5af2fe10", "first_seen": 1796124901.4790921, "company": "Zscaler", "title": "Product Marketing Manager - ThreatLabz"}
+{"uid": "c49ec7536e99feed27b09fa8baf92989606ca88f", "first_seen": 1796124901.4790947, "company": "Zscaler", "title": "Product Marketing Manager -ZPA"}
+{"uid": "c72b9f27e94f7eb4e2bfce99f66cd25b21dcfdd3", "first_seen": 1796124901.479251, "company": "Zscaler", "title": "Senior Product Support Engineer"}
+{"uid": "fafcffece489bcd81d4589d6b300bbb9a1e58a3d", "first_seen": 1796124901.4793532, "company": "Zscaler", "title": "Senior Software Development Engineer"}
+{"uid": "8cae31a95651a2ae36f4e0bd625bd92e22bea944", "first_seen": 1796124901.4793608, "company": "Zscaler", "title": "Senior Specialist Sales Engineer, Data Security"}
+{"uid": "85a5e9d6458073909e63547c833e93b33ce929e8", "first_seen": 1796124901.4794939, "company": "Zscaler", "title": "Sr. Staff Software Development Engineer"}
+{"uid": "06f595368585c4b6474ea71fcd55bbcd9319cf03", "first_seen": 1796124901.4795263, "company": "Zscaler", "title": "Sr. Threat Researcher"}
+{"uid": "0982056cb6bc6820e0f6656df8e8723b4d09b956", "first_seen": 1796124901.4795356, "company": "Zscaler", "title": "Staff DevOps Engineer - Platform Engineering (AI Security)"}
+{"uid": "2cb685a776f273689a5f78fa1b11dd882df1ebc4", "first_seen": 1796124901.4799438, "company": "Rise", "title": "OSP Engineer (copy)"}
+{"uid": "19ba482db327d971ea43d35d34f52a038dec2171", "first_seen": 1796124901.480136, "company": "Check Point Software Technologies", "title": "Managed Services Consultant, MXDR (L2) Night Shift"}
+{"uid": "8ed332050e06cd099fb19acc45ec2a741da49475", "first_seen": 1796124901.480139, "company": "Check Point Software Technologies", "title": "Software Engineer "}
+{"uid": "b22077ece994ac57c3c6d744ef95609e60e80797", "first_seen": 1796124901.480883, "company": "ServiceNow", "title": "Senior Workday Integration Developer"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1796124901.5095186}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1796124901.5095248}
