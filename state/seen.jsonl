@@ -6556,6 +6556,55 @@
 {"uid": "676be60e3423955205d55068bc3b21d8e9d0a853", "first_seen": 1796960784.4339287, "company": "Novartis", "title": "Assoc. Dir. DDIT ISC Enterprise Security Architecture – Microsoft Security Architect"}
 {"uid": "f855ba5799ee29359b10b612b4da70244c17f49d", "first_seen": 1796960784.4340124, "company": "NVIDIA", "title": "Senior High-Performance System Architect"}
 {"uid": "f2777b779a61a07e51acd2ed99b96b87603da7c1", "first_seen": 1796960784.434015, "company": "NVIDIA", "title": "Senior HPC AI Cluster Engineer"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1796960784.4562225}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1796960784.4562283}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1796960784.456231}
+{"uid": "79ef65068391e10668b9b8064a10499857dae17f", "first_seen": 1797020066.8584988, "company": "Authomize", "title": "Manager, Software Engineering – Workload"}
+{"uid": "b5efda491a3103a307cdaac4de4c754b87b3f6ce", "first_seen": 1797020066.8589003, "company": "Redis", "title": "Sr. Sales Compensation Analyst"}
+{"uid": "93910954c74329aedc7a250bc2d2435f022f7802", "first_seen": 1797020066.8593247, "company": "Velocity Global Israel", "title": "Specialist, Experience II"}
+{"uid": "100bfe7d14a019a369e19434435043c475f02637", "first_seen": 1797020066.8615365, "company": "CLEAR - Corporate", "title": "Manager, B2B Marketing Operations (CLEAR1 - B2B)"}
+{"uid": "8f90a7ca6bb44bbf372638457d9c23aba217e0e3", "first_seen": 1797020066.8615446, "company": "CLEAR - Corporate", "title": "Manager, Workforce Operations & Analytics"}
+{"uid": "813cdbaa77654f54558b3b163a14494fba8f6e9d", "first_seen": 1797020066.8615477, "company": "CLEAR - Corporate", "title": "People Operations Manager"}
+{"uid": "d101c6a627353b9dbe68012f18646aaf2276697e", "first_seen": 1797020066.8615508, "company": "CLEAR - Corporate", "title": "Product Marketing Manager (B2C)"}
+{"uid": "bab58763913505b1df5cd2aaae97c8136e98d583", "first_seen": 1797020066.861583, "company": "CLEAR - Corporate", "title": "Senior Manager, Strategic Partnerships"}
+{"uid": "048f1889f608b285e9a9af0892b5ea79d0d16531", "first_seen": 1797020066.861586, "company": "CLEAR - Corporate", "title": "Senior Manager, Strategy & Operations - TSA PreCheck"}
+{"uid": "b9c5254b802864dfe6bf9047e10f7ef85d33ed75", "first_seen": 1797020066.8618531, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "9e6559efc9715055ae3a164ab7d790ae317f2207", "first_seen": 1797020066.8618581, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "5c618b4e30b863956ad47723d7a0ed3f57ce148f", "first_seen": 1797020066.8618612, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "2fab85bf6974f51a80b20f3cc7127ebd2e54d5db", "first_seen": 1797020066.8618698, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "4319cd6223b14fe32011939498106c90d142d889", "first_seen": 1797020066.861873, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "44243c23ade674e6eed06d5c9209bfaa34fc2aed", "first_seen": 1797020066.8618755, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "c0d7596efbd2a7a036701ffea562e6030badce1c", "first_seen": 1797020066.8618782, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "f170a28d83f4ae95b9c51e66ee433bf843bc3892", "first_seen": 1797020066.8618808, "company": "Connecteam", "title": "Account Executive - SMB"}
+{"uid": "58a7dfe3f21225ab9b44b85bea99e816d88a2fb2", "first_seen": 1797020066.8620706, "company": "Cortica", "title": "ABA Clinical Director"}
+{"uid": "8cae072669198cf65256155d8352356eec52467b", "first_seen": 1797020066.8621557, "company": "Cortica", "title": "Nurse Practitioner"}
+{"uid": "1e8064677bb5141817de4502546fb6a5ca729ab2", "first_seen": 1797020066.8621585, "company": "Cortica", "title": "Nurse Practitioner "}
+{"uid": "41dcae625231246f151bac2f645878c65c7087d0", "first_seen": 1797020066.8622754, "company": "Tenable, Inc.", "title": "Federal Territory Account Manager- FSI"}
+{"uid": "e7de00bbcdd465a1dc155d0bc964feb59567be40", "first_seen": 1797020066.8623102, "company": "Tenable, Inc.", "title": "Regional Marketing Manager, ANZ"}
+{"uid": "326e19bd75309b06a7b821bf523dbeac6d106759", "first_seen": 1797020066.8623276, "company": "Tenable, Inc.", "title": "Security Engineer"}
+{"uid": "5147c78c670e1d8fc9be266ce7db128e8f2611e5", "first_seen": 1797020066.8626218, "company": "Hippo Insurance", "title": "Product Manager, Data"}
+{"uid": "50eef7dbe4b41d0fc06550e9568b61917d900707", "first_seen": 1797020066.8627992, "company": "JFrog", "title": "Field Marketing Manager, Growth"}
+{"uid": "745a36b3664a3895a3ec68c10c49aed2692a6343", "first_seen": 1797020066.862823, "company": "JFrog", "title": "Omnichannel Marketing Manager"}
+{"uid": "cdcb4402a1755a18e0a4f4cf4081a9343f11fc0d", "first_seen": 1797020066.8628683, "company": "JFrog", "title": "Senior Manager, Global Events"}
+{"uid": "ebf7100867d398655c8d7e5d587e53ba537df4b2", "first_seen": 1797020066.8630323, "company": "New Relic", "title": "Director, Software Engineering"}
+{"uid": "0df1f30079f1114f27e715d88f07d4dcfdb4ca57", "first_seen": 1797020066.8630376, "company": "New Relic", "title": "Executive Assistant to the CEO"}
+{"uid": "e5991f299b1935c5d6275455a10380834d32bbda", "first_seen": 1797020066.8632512, "company": "NICE", "title": "Partner Sales Manager, Actimize"}
+{"uid": "5bfdc754cda6a20ef0a007b69909962471036ede", "first_seen": 1797020066.8633316, "company": "NICE", "title": "Senior Business Applications Analyst (Salesforce admin, CPQ)"}
+{"uid": "118255517f5f81105a1d859e3c992a0582ff5f70", "first_seen": 1797020066.863455, "company": "NICE", "title": "Specialist Forward Deployed Engineer"}
+{"uid": "e0e06bdf7e5dc12c61d741fe9065f6c433e3b506", "first_seen": 1797020066.8636446, "company": "Oasis Physical Therapy", "title": "Physical Therapist Assistant"}
+{"uid": "a02b75960d502cfce9f01f0e5b9d81ecf75713b8", "first_seen": 1797020066.8642728, "company": "SolarWinds", "title": "Copy of Senior Data Platform Engineer"}
+{"uid": "cc20beba62eed2a6284b2f30e6c62b776b2ad612", "first_seen": 1797020066.8645093, "company": "Taboola", "title": "Software Engineer – Frontend"}
+{"uid": "553b3cccc1d496c2916d635300510dd32af29b27", "first_seen": 1797020066.865813, "company": "Zscaler", "title": "Sales Account Executive 2 - Enterprise"}
+{"uid": "7a20e3c67175d47b692ee8807d1f72af7f9f1626", "first_seen": 1797020066.866304, "company": "Zscaler", "title": "Technical Success Manager"}
+{"uid": "04f3a40e9f3ff8bd2dc13a8c7c920c8c545f1438", "first_seen": 1797020066.8667827, "company": "Zadara", "title": "DevOps Engineer"}
+{"uid": "05db90204d4a8d70a6db63e2ba7a537d6e6898c0", "first_seen": 1797020066.8667855, "company": "Zadara", "title": "DevOps Engineer"}
+{"uid": "4905dcff6c75605e1d2a0af21aa022330f982602", "first_seen": 1797020066.8668118, "company": "Check Point Software Technologies", "title": "Territory Manager"}
+{"uid": "b93d7b257ea05a963e4ab80a97834d305b2d614e", "first_seen": 1797020066.8668153, "company": "Check Point Software Technologies", "title": "Field Marketing Manager"}
+{"uid": "50df93edfdb272072c95244cbb423f9e5888924f", "first_seen": 1797020066.8668187, "company": "Check Point Software Technologies", "title": "Managed Services Analyst, MXDR (SOC)"}
+{"uid": "e414f229844bbe1777c4bdd5c28af8a1b37fa91e", "first_seen": 1797020066.8668215, "company": "Check Point Software Technologies", "title": "Partner Marketing Manager, APAC"}
+{"uid": "7c04672fe4432d104c47c2f6567de8b404d6a5ce", "first_seen": 1797020066.8676934, "company": "TRIGO", "title": "Contrôleur Dimensionnel (H-F)"}
+{"uid": "4bf312a1df44dd4fe5c0c4c3d1e3b7a8f26413ee", "first_seen": 1797020066.867697, "company": "TRIGO", "title": "Formateur technique H/F"}
+{"uid": "f64b494362efccf6b4d23ed0b5f696a01ae12bc2", "first_seen": 1797020066.8676996, "company": "TRIGO", "title": "Technicien Assurance Qualité  H/F"}
+{"uid": "7d79a6204260cfd4c239881dd4117188c03b3298", "first_seen": 1797020066.8677027, "company": "TRIGO", "title": "Technicien Qualité Rédaction de Dérogations H/F"}
+{"uid": "6867dd696ed017bcbd582e0ce0f353c3aaf871aa", "first_seen": 1797020066.8677058, "company": "TRIGO", "title": "Stivuitorist cu experienta Brasov "}
+{"uid": "a9f7be8ae201a53ebc099f95b273ef9dfacb55ed", "first_seen": 1797020066.8681045, "company": "PayPal", "title": "Sr Legal Counsel"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797020066.8950417}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797020066.8950474}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797020066.8950512}
