@@ -6725,8 +6725,93 @@
 {"uid": "ef3de2e96929cec11afc67d8748d1c0cdc21ecc2", "first_seen": 1797302969.3400648, "company": "Cisco", "title": "ASIC Engineer- ETR- Israel"}
 {"uid": "980bfab12423d6a1b551a5105233facc8dad586f", "first_seen": 1797302969.3400679, "company": "Cisco", "title": "DFT Intern- ETR- Israel"}
 {"uid": "80a854593acc1cbe65e8dbcf8044933a2efe4d72", "first_seen": 1797302969.340437, "company": "ThermoFisher", "title": "(Senior) Project Manager - Internal Medicine"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797302969.368635}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797302969.3686407}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797302969.3686447}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797302969.3686476}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797302969.3686504}
+{"uid": "c1162df32b0f6f0e42bbf51d73952de499d01263", "first_seen": 1797374784.758963, "company": "Authomize", "title": "Senior Software Engineer – Workload Secrets Vault"}
+{"uid": "28dd8b000052d9e3363407a5665baa72e94696d2", "first_seen": 1797374784.7591329, "company": "Authomize", "title": "Senior Manager, Security Operations"}
+{"uid": "c92c539a352252a346d61625e7ac9ad5eb44c0dc", "first_seen": 1797374784.7591565, "company": "Bynder Israel", "title": "Enterprise Sales Manager, EMEA"}
+{"uid": "71b08306c80f9a23745db2229b48178a7e21a54c", "first_seen": 1797374784.7591743, "company": "Bynder Israel", "title": "Vice President, Customer Success"}
+{"uid": "3a676dbe79b348e358dbecd1501bfccc82262699", "first_seen": 1797374784.7592068, "company": "Bynder Israel", "title": "Technical Specialist, API & Integrations"}
+{"uid": "63d17e8f169fd6d2ed2b70f9666db9bbdc31957b", "first_seen": 1797374784.7592735, "company": "HoneyBook", "title": "Creative Manager (Creators & UGC)"}
+{"uid": "2c1f57763b3c1cf0e018fc4e08d75631768954e2", "first_seen": 1797374784.7593076, "company": "Lemonade", "title": "CLX Car Advocate, File Owner"}
+{"uid": "c83585ad5ed04398ecd380003f2e61aac30fae5c", "first_seen": 1797374784.759392, "company": "Lemonade", "title": "Senior Actuarial Analyst"}
+{"uid": "763f2cd7d31842700228192a4810231a94ad341f", "first_seen": 1797374784.7597742, "company": "Snyk", "title": "Platform Engineer"}
+{"uid": "d2dfb8709a16224bfd70a94ee54997c2c19b0e52", "first_seen": 1797374784.7597976, "company": "Snyk", "title": "Account Executive"}
+{"uid": "ca81c4b7e536b9495c98315d317b01a8aab2af24", "first_seen": 1797374784.75981, "company": "Snyk", "title": "Senior Technical Success Manager"}
+{"uid": "81207babe1e0c317ad1513320b583501f3cb5bb3", "first_seen": 1797374784.7598689, "company": "Snyk", "title": "Platform Engineer"}
+{"uid": "3ccd5542b5317073c1be073bd93f13759dcb0514", "first_seen": 1797374784.759893, "company": "Snyk", "title": "Account Executive"}
+{"uid": "1ae2d8a185dc093033b7ac6fbec2072f117d9002", "first_seen": 1797374784.7598956, "company": "Snyk", "title": "Senior Technical Success Manager"}
+{"uid": "f233a0fdf8121c4bc237603ffa9e4d48e62a5e77", "first_seen": 1797374784.7599547, "company": "Velocity Global Israel", "title": "SDR - EMEA"}
+{"uid": "ebfbb8a00a9aca906e3780debdfa4f5fcaec14ac", "first_seen": 1797374784.7599761, "company": "Velocity Global Israel", "title": "Engineering Manager, Conversational AI"}
+{"uid": "7d8e43ca123a960637817c02896d655142569f4a", "first_seen": 1797374784.7599795, "company": "Verint", "title": "Customer Success Senior Manager"}
+{"uid": "31c022f42876af0e04abb3cd848172cb5309dfc7", "first_seen": 1797374784.7600768, "company": "Verint", "title": "Sr. Manager, Customer Journey & Value"}
+{"uid": "619f7a735797a0efef098c5766c4963f09707294", "first_seen": 1797374784.7603095, "company": "Ceragon", "title": "Software Development Engineer"}
+{"uid": "ece336d5d3650a0ae55eee0677d89fd36817863e", "first_seen": 1797374784.7607458, "company": "Nym Health", "title": "Engineering Team Lead - Infrastructure, Applications & Data"}
+{"uid": "127fe0bd1e6294e04c5410d70a08f127f74bbbc8", "first_seen": 1797374784.7611496, "company": "Silverfort", "title": "Product Manager, Cloud Observability"}
+{"uid": "c718bc623096edf9f2611391909cd539f22123ce", "first_seen": 1797374784.7612805, "company": "Upwind Security", "title": "Channel Director- Japan"}
+{"uid": "962e5909e9b51f90742ad7ea8cb390f2ce4a6b96", "first_seen": 1797374784.7613826, "company": "Upwind Security", "title": "RD - Commercial West"}
+{"uid": "f125f54fd6fb907f48a8b89bfbbae5aaff6fad11", "first_seen": 1797374784.76139, "company": "Upwind Security", "title": "Regional Director Sales, Southwest"}
+{"uid": "c9fadb3a1265802e0751a8bac850c92b57577b12", "first_seen": 1797374784.7616148, "company": "Aidoc", "title": "Senior Talent Acquisition Partner (ML Replacement)"}
+{"uid": "2cf4e30964fb36e69ddc0ca659707a572257e6fd", "first_seen": 1797374784.761646, "company": "AppsFlyer", "title": "Account Executive "}
+{"uid": "68789f4a6a2d688521ccecad89dba98ba06d06bd", "first_seen": 1797374784.761697, "company": "AppsFlyer", "title": "Sales Development Representative- France & Southern Europe"}
+{"uid": "1c5157cad2b4af93e1db9d43ee09b98d74e61bbc", "first_seen": 1797374784.762138, "company": "Cato Networks", "title": "Senior FP&A Analyst"}
+{"uid": "5e39400419f2c1d062eaed09e658de7ef4c8fe51", "first_seen": 1797374784.762425, "company": "Clutch Technologies Inc.", "title": " Lot Attendant"}
+{"uid": "2e5ef14a41e16dc437f49e27a94ff8b0a6b57f23", "first_seen": 1797374784.7625058, "company": "Clutch Technologies Inc.", "title": "Vehicle Dispatcher"}
+{"uid": "ed78b59d6897ef6ae13d6dc3cff4fa4e1b3dc30c", "first_seen": 1797374784.7630332, "company": "Tenable, Inc.", "title": "Senior Enterprise Security Engineer"}
+{"uid": "281ef5e4b35aa4ea9e39575f4d036e92a1f143a3", "first_seen": 1797374784.7630363, "company": "Tenable, Inc.", "title": "Senior Key Commercial Territory Manager"}
+{"uid": "8adf2f785fa95c264b9ca5409e9987023283aa7c", "first_seen": 1797374784.763076, "company": "Tenable, Inc.", "title": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo (Remote)"}
+{"uid": "a566cc8cb7921e52c698396b9cb24e485a52aa61", "first_seen": 1797374784.7631273, "company": "Forter", "title": "Senior Customer Success Manager"}
+{"uid": "6e5d4e908248ec66baeafea757fc616afc34c3fe", "first_seen": 1797374784.7633162, "company": "Hippo Insurance", "title": "Associate Program Manager"}
+{"uid": "d50208f77721860b387dd18df02950245a7b8fe3", "first_seen": 1797374784.7633955, "company": "Honeycomb Insurance", "title": "Underwriting Assistant "}
+{"uid": "2d725dd8b2903a8d66e3577dd256ce995d8a7ad8", "first_seen": 1797374784.7635732, "company": "JFrog", "title": "Senior Manager, Customer Marketing"}
+{"uid": "6b523d5b23d3c80cdd9aaad0f5b59f6d2e7624bb", "first_seen": 1797374784.7638032, "company": "New Relic", "title": "Solutions Consultant II"}
+{"uid": "87e0909ed8e102c0f38b86802ab80237888cdf17", "first_seen": 1797374784.7638843, "company": "NICE", "title": "Group Manager, CX"}
+{"uid": "f7f9754b186ae237791e5f7108f9596b4b8650f2", "first_seen": 1797374784.764138, "company": "NICE", "title": "Software Engineer, CX"}
+{"uid": "21e4de8863b71e47ab9031abadbcfec6edc01feb", "first_seen": 1797374784.7641568, "company": "NICE", "title": "Solutions Sales Executive"}
+{"uid": "3f818ba9951defa2bec9de945cfcf77243d1e4cb", "first_seen": 1797374784.7641912, "company": "NICE", "title": "Tech Manager, Customer Support"}
+{"uid": "23d0ab5715ed1274f514483d28fd9a14854ff54b", "first_seen": 1797374784.7644005, "company": "Pagaya ", "title": "Head of Marketing"}
+{"uid": "37d3bd394025ec9c8ae2b5294fe63bc0038e290c", "first_seen": 1797374784.764408, "company": "Pagaya ", "title": "Marketing Communications Manager"}
+{"uid": "dd32fe41d7f1f7c5fe6bf0425c69f7e344baba69", "first_seen": 1797374784.7644355, "company": "Payoneer", "title": "B2B BDM"}
+{"uid": "f598293b13e8d0e028cb2209464a544ba4641a50", "first_seen": 1797374784.7645361, "company": "Payoneer", "title": "Portfolio Risk Lead, North America"}
+{"uid": "b73248336631262c043eee8626ffa3ef8f2dcb76", "first_seen": 1797374784.764575, "company": "Payoneer", "title": "Senior Account Executive"}
+{"uid": "4cceb9bef74b8df2d5111cafa498403fb5f86f77", "first_seen": 1797374784.764727, "company": "Riskified", "title": "Product Enablement Manager, (Maternity leave cover, 9 months)"}
+{"uid": "0a4dcee8cf9b4d8d06f7a6ef6f8a28b91122d837", "first_seen": 1797374784.7647352, "company": "Riskified", "title": "Regional Marketing Manager "}
+{"uid": "c3c9e4ee5dc7ff9a831af7bc89dc1f2e03ae414a", "first_seen": 1797374784.7647383, "company": "Riskified", "title": "Revenue Enablement Manager EMEA + APAC "}
+{"uid": "018592dda9c67e09f3e51c112915494582496d5d", "first_seen": 1797374784.7647598, "company": "Riskified", "title": "Senior Data Scientist "}
+{"uid": "7e09ae1252dab80f963b1e6d64aa8f2d116905e8", "first_seen": 1797374784.7648432, "company": "Similarweb", "title": "AI Engineer"}
+{"uid": "8f301498dbfa378bad23120a2bb6d623489d889c", "first_seen": 1797374784.7649832, "company": "SolarWinds", "title": "Digital Growth Marketing Manager"}
+{"uid": "e11d393e20a8152dd97290c52e94a41cb5ca6224", "first_seen": 1797374784.765412, "company": "Via", "title": "Analytics Engineer"}
+{"uid": "27ea742e422d0acb044f2eb1ef68f8a42dd14121", "first_seen": 1797374784.7655034, "company": "Via", "title": "Enterprise BDR"}
+{"uid": "5de5e762e1057a88807388524671b03b16c2c0ee", "first_seen": 1797374784.7655344, "company": "Via", "title": "Field Operations Manager "}
+{"uid": "6b60dce11cc4b4b2e42b4a6362f2481488535086", "first_seen": 1797374784.7655618, "company": "Via", "title": "General Manager, National Operations"}
+{"uid": "bf028eb7bb0366123b38470815381fa5307415f7", "first_seen": 1797374784.766101, "company": "Wiz, Inc.", "title": "Sr. Solutions Engineer - North India"}
+{"uid": "5d515931edf85e622144e2c6d0345ef57c79eca7", "first_seen": 1797374784.766236, "company": "Zscaler", "title": "Commercial Account Executive "}
+{"uid": "819ce7e15e983814509045f3cc45452aebccb247", "first_seen": 1797374784.7663207, "company": "Zscaler", "title": "Marketing Manager, Marketing Programs & Experience"}
+{"uid": "6802295600982bdfff736d89d48e4a99d0854367", "first_seen": 1797374784.766575, "company": "Zscaler", "title": "Senior Manager, Sales Engineering - Enterprise, West"}
+{"uid": "9850176af07adc2b6ef7797fd9bd2a1b569e48d8", "first_seen": 1797374784.7666385, "company": "Zscaler", "title": "Senior Revenue Enablement Specialist"}
+{"uid": "8807bf23dff30af4f6d2a0e1c0e9c66efae90761", "first_seen": 1797374784.7667956, "company": "Zscaler", "title": "Sr. Site Reliability Engineer-Federal, Security Clearance"}
+{"uid": "865daa8325b58a79fb6c13643fb9037a5fb83eab", "first_seen": 1797374784.766818, "company": "Zscaler", "title": "Sr. Staff Site Reliability Engineer-Federal, Security Clearance"}
+{"uid": "e1317a44810e446698db2681a793d9aaae8edd59", "first_seen": 1797374784.7668288, "company": "Zscaler", "title": "Sr. Staff Software Development Engineer"}
+{"uid": "e67dd195bbafde76d839f7ac1ea9101c8c087011", "first_seen": 1797374784.7668562, "company": "Zscaler", "title": "Sr. Staff Software Development Engineer (C/C++/Linux/Networking)"}
+{"uid": "5ec9c45e62134a6e697f5fa7d33a71c6b4fc5cb3", "first_seen": 1797374784.766893, "company": "Zscaler", "title": "Staff Integration Engineer (Security Platform and Data Pipelines)"}
+{"uid": "7721891447e79a1daac0a0af1c0a1e6e0b2b8d57", "first_seen": 1797374784.766915, "company": "Zscaler", "title": "Staff Site Reliability Engineer-Federal, Security Clearance"}
+{"uid": "807f6b6ef41648af7f6ab3a72eb0ecc2d4a72b67", "first_seen": 1797374784.767506, "company": "Zadara", "title": "Senior Software Engineer - Compute Virtualization"}
+{"uid": "e3294787ca8687645574912e5053925c08ed6d26", "first_seen": 1797374784.7675238, "company": "Check Point Software Technologies", "title": "Professional Services Consultant"}
+{"uid": "cd7ffb5b2fdffeb590d378b7acaf51dd7b91c835", "first_seen": 1797374784.7675266, "company": "Check Point Software Technologies", "title": "Major Account Manager"}
+{"uid": "97dc9d32fa0d8b6d8d048fd713271a0822ff203b", "first_seen": 1797374784.7675302, "company": "Check Point Software Technologies", "title": "Major Account Manager"}
+{"uid": "a8476778146d22cc9eaeb4a0fcfac19085b452df", "first_seen": 1797374784.7675333, "company": "Check Point Software Technologies", "title": "Sales Specialist, Managed Services"}
+{"uid": "08d4812e0c25f7ba5daf7b7f2ac443f26878c187", "first_seen": 1797374784.7675364, "company": "Check Point Software Technologies", "title": "Security Engineer, Workspace Security"}
+{"uid": "764b70e1b3a6b577dd3a4f43faf926c02da629f2", "first_seen": 1797374784.7675395, "company": "Check Point Software Technologies", "title": "Professional Services Consultant"}
+{"uid": "992d90e5ed8946a58bc6375540b1cd386fc49c25", "first_seen": 1797374784.7675424, "company": "Check Point Software Technologies", "title": "Area Manager, Central Canada "}
+{"uid": "5ec6efaa5c42e8952416f07c5ad85c3fa8fbbf6b", "first_seen": 1797374784.7675455, "company": "Check Point Software Technologies", "title": "Area Sales Manager, Central Canada"}
+{"uid": "3f6c55173488eaee0d414fcaca411b188d612de2", "first_seen": 1797374784.7675483, "company": "Check Point Software Technologies", "title": "Incident Response Team Leader"}
+{"uid": "3edd5b5c45c69c1a6cee4ce23727b054a5dadd40", "first_seen": 1797374784.7675512, "company": "Check Point Software Technologies", "title": "Territory Account Manager, Exposure Management-DACH Region (Remote)"}
+{"uid": "647fbb850cbab063e27ac08f48a0943a0a8994e5", "first_seen": 1797374784.7675543, "company": "Check Point Software Technologies", "title": "Territory Account Manager, Exposure Management-DACH Region (Remote)"}
+{"uid": "d4215a8fd55103c5f92bf81a617b8e7f86d0621d", "first_seen": 1797374784.7675571, "company": "Check Point Software Technologies", "title": "Territory Account Manager, Exposure Management-DACH Region (Remote)"}
+{"uid": "1734db94320a177b14edbd512d12dcc2baf31729", "first_seen": 1797374784.7683797, "company": "TRIGO", "title": "Chef d'équipe de production 2*8 - H/F"}
+{"uid": "53733b3f99cdf2f5e8c74b0c42c71d59a8ee654c", "first_seen": 1797374784.768383, "company": "TRIGO", "title": "Mécanicien automobile (H/F)"}
+{"uid": "9055e32ded93099b32cf1525fd2dcc21d550b4df", "first_seen": 1797374784.7683861, "company": "TRIGO", "title": "Assistant(e) ADV F/H - CDD"}
+{"uid": "76ea21af4986270ae8c3d5938220c3fbde978691", "first_seen": 1797374784.7683892, "company": "TRIGO", "title": "Group Treasury Manager (H/F)"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797374784.7972388}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797374784.7972448}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797374784.7972484}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797374784.7972512}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797374784.7972543}
