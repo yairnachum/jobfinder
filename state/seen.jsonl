@@ -6900,8 +6900,32 @@
 {"uid": "5d2472da73d7a32428ec03d434647b93f9908f14", "first_seen": 1797450906.5719562, "company": "Check Point Software Technologies", "title": "Sales Engineer - Global Accounts"}
 {"uid": "ac6e4f2c64ec9fe52d104531981922d302a65b4f", "first_seen": 1797450906.5719647, "company": "Check Point Software Technologies", "title": "Channel Sales Engineer"}
 {"uid": "a8d7618666c59e82bb94513b9374d84c9a85fa0e", "first_seen": 1797450906.5727634, "company": "TRIGO", "title": "Contrôleur Dimensionnel (H-F)"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797450906.603423}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797450906.603429}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797450906.6034331}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797450906.6034365}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797450906.6034396}
+{"uid": "bda97134f886095f87158981976a2924809fc138", "first_seen": 1797470450.8062, "company": "Authomize", "title": "Enterprise Account Executive, Mid Atlantic"}
+{"uid": "a74b41207484adbfa1014b80b8a8d8be5fc822ef", "first_seen": 1797470450.8062167, "company": "Authomize", "title": "Offensive Security Engineer"}
+{"uid": "25da50a865212204c26206e083fdfdc4d582721d", "first_seen": 1797470450.8064654, "company": "Lemonade", "title": "Treasury Senior Manager"}
+{"uid": "8c8fbf0f0b44b4f7a3a48ed10a24b61a0c4059e7", "first_seen": 1797470450.8067698, "company": "Snyk", "title": "Manager, Sales Development"}
+{"uid": "dbde4e887647baaa7f2503761c3e7d946f73b747", "first_seen": 1797470450.806823, "company": "Snyk", "title": "Manager, Sales Development"}
+{"uid": "b1995ec92b2bce466652cbc8f64aafdd5d6eae6f", "first_seen": 1797470450.8079362, "company": "Aidoc", "title": "Sales Director - Neurovascular and Cardiovascular"}
+{"uid": "c0659793dc0250f9f5fd765ac9b64313d878208f", "first_seen": 1797470450.808168, "company": "Cato Networks", "title": "Analyst Relations Manager"}
+{"uid": "8761cdc7e0112bf2df522a6d0e07ed121c780979", "first_seen": 1797470450.8082416, "company": "Cato Networks", "title": "Major Sales Director, Japan"}
+{"uid": "7e0e1af1199c732cea6681e9fa653cd8f7d545d4", "first_seen": 1797470450.8090873, "company": "Hippo Insurance", "title": "Strategic Finance Manager "}
+{"uid": "142ad1690746834a0cd719f7370d7e005d2b7747", "first_seen": 1797470450.8091168, "company": "Island", "title": "Alliance Manager"}
+{"uid": "df428dc72fe244f471a1975246bd4b0f4e2728c9", "first_seen": 1797470450.8091447, "company": "Island", "title": "Program Manager, Alliances & Advisors"}
+{"uid": "5adc239625c141a638acca32653ec041c8f311c1", "first_seen": 1797470450.8095386, "company": "NICE", "title": "Senior DevOps Engineer - (US Night Shift 10pm - 6am)"}
+{"uid": "015735e5da1f16a173b5be04a0b4cf2522b2aeb1", "first_seen": 1797470450.810144, "company": "SolarWinds", "title": "Helpdesk Analyst"}
+{"uid": "ae5955f13444c6c3d58320436beea66c3bc2c360", "first_seen": 1797470450.8102725, "company": "Taboola", "title": "Business Operations Manager"}
+{"uid": "2acd435a11aabb95cd80a2f1a3a1a9a6076ab2c1", "first_seen": 1797470450.8102746, "company": "Taboola", "title": "Business Operations Manager"}
+{"uid": "addf15b46cc2df056c54664a45a3cb4dcbfba3ba", "first_seen": 1797470450.8102765, "company": "Taboola", "title": "Business Operations Manager"}
+{"uid": "ce5eafb74f0137d53ec0424fd4ca6de190328f65", "first_seen": 1797470450.8103478, "company": "Torq", "title": "Major Accounts Regional Sales Manager (South Texas)"}
+{"uid": "4edad1560d62587b71b799e83b28a1053f6133fb", "first_seen": 1797470450.8103554, "company": "Torq", "title": "Named Accounts Regional Sales Manager - St. Louis"}
+{"uid": "875913820da1c854e2df757c8070e128204b0e61", "first_seen": 1797470450.8110912, "company": "Zscaler", "title": "Product Regional Director 1"}
+{"uid": "b10051f06a980673516a738e6c84a5dcbe62858c", "first_seen": 1797470450.8112094, "company": "Zscaler", "title": "Senior Sales Engineer - Brazil"}
+{"uid": "c18a8fd17bf435789e484bcac8a348d2f2befdd1", "first_seen": 1797470450.8113248, "company": "Zscaler", "title": "Sr Staff Site Reliability Engineer, Cloud Infrastructure & Operations"}
+{"uid": "f4b35ef8ec32e287c41d2d9fddcee5d94679d950", "first_seen": 1797470450.811691, "company": "WalkMe", "title": "Account Executive (Osaka)"}
+{"uid": "e8e1b751eae0fb9f447846d8767e14b4a337d2e1", "first_seen": 1797470450.8117547, "company": "Check Point Software Technologies", "title": "Sales Specialist, Managed Services"}
+{"uid": "2528f074ea8cfb68c0207ebaf147f1a0e7eb8fee", "first_seen": 1797470450.8126955, "company": "NVIDIA", "title": "Senior SW Engineer for Tools and AI Automation, Program Management"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797470450.831851}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797470450.8318553}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797470450.831858}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797470450.8318598}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797470450.831862}
