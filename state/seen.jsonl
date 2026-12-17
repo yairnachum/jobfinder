@@ -6924,8 +6924,17 @@
 {"uid": "f4b35ef8ec32e287c41d2d9fddcee5d94679d950", "first_seen": 1797470450.811691, "company": "WalkMe", "title": "Account Executive (Osaka)"}
 {"uid": "e8e1b751eae0fb9f447846d8767e14b4a337d2e1", "first_seen": 1797470450.8117547, "company": "Check Point Software Technologies", "title": "Sales Specialist, Managed Services"}
 {"uid": "2528f074ea8cfb68c0207ebaf147f1a0e7eb8fee", "first_seen": 1797470450.8126955, "company": "NVIDIA", "title": "Senior SW Engineer for Tools and AI Automation, Program Management"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797470450.831851}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797470450.8318553}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797470450.831858}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797470450.8318598}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797470450.831862}
+{"uid": "460aabc6f7fa47bb9580342cd98edc1f68f3273e", "first_seen": 1797493252.4251137, "company": "Lemonade", "title": "Actuarial Associate, Car "}
+{"uid": "3dbd067ef43eff867416236a42e525854f5ab2db", "first_seen": 1797493252.4251716, "company": "Lemonade", "title": "Actuary, Car "}
+{"uid": "003d170fff8d1c6557e108090bde533bb1638abf", "first_seen": 1797493252.4259377, "company": "Zafran", "title": "Product Designer"}
+{"uid": "0615f1d89b2d60e12a980c2fc52f8278698254b8", "first_seen": 1797493252.4288018, "company": "Tenable, Inc.", "title": "Territory Account Manager"}
+{"uid": "3f7610608eaf237713b1fefe47b1754704ab1232", "first_seen": 1797493252.4295247, "company": "NICE", "title": "Account Executive"}
+{"uid": "6adfb3a3ea8d4dbaec9c4b5a942a9f0280fe043d", "first_seen": 1797493252.429815, "company": "NICE", "title": "Senior Software Engineer "}
+{"uid": "85c9b0d983f9f52fc36d871497fc1b0dfe0b351e", "first_seen": 1797493252.4298484, "company": "NICE", "title": "Software Engineer "}
+{"uid": "3a7e678f0d42b32774b128577bf2852efbde227b", "first_seen": 1797493252.4303246, "company": "Payoneer", "title": "Senior Manager, Customer Activation & Growth"}
+{"uid": "eef107ab1a83aeceb69b4f78da0f30f85ff64c3a", "first_seen": 1797493252.4332693, "company": "Check Point Software Technologies", "title": "Sales Engineer"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797493252.4640193}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797493252.4640245}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797493252.4640284}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797493252.464032}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797493252.4640348}
