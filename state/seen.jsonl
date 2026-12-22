@@ -7192,10 +7192,43 @@
 {"uid": "243a5a655372ff286d75ea4fa8272a57fc49de15", "first_seen": 1797924931.9212651, "company": "Payoneer", "title": "People Partner"}
 {"uid": "96ea76952741c4c7d967dfe3b4488b6887ec542e", "first_seen": 1797924931.9218183, "company": "SolarWinds", "title": "Senior Solutions Engineer"}
 {"uid": "050eea59fdfd12a5deeccc8c3348352603d17936", "first_seen": 1797924931.925964, "company": "NVIDIA", "title": "Software Architect, GPU Networking"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797924931.9566145}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797924931.9566207}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797924931.956624}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797924931.9566271}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1797924931.9566302}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797924931.9566333}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1797924931.9566367}
+{"uid": "1729f5bebb2af37d2d8f337dfcc1423d17f47a1f", "first_seen": 1797952916.2147124, "company": "Redis", "title": "Customer Success Manager"}
+{"uid": "6a43e5dcd3d91e3ef69efc35cdb90701104d7b48", "first_seen": 1797952916.2148015, "company": "Simply", "title": "Vertical Growth Lead"}
+{"uid": "4013dded5971c46adaef283534f4c1859a24190b", "first_seen": 1797952916.2155063, "company": "Earnix", "title": "Product Designer - Maternity Leave Replacement (7 month)"}
+{"uid": "849e6d135b4686a1e79e8a84d9d869906d1273c2", "first_seen": 1797952916.2160923, "company": "Upwind Security", "title": "Applied Scientist"}
+{"uid": "8e8bc8f73770e9319b29ecbdbbb010683c5c2d58", "first_seen": 1797952916.2161758, "company": "Upwind Security", "title": "Machine Learning Engineer"}
+{"uid": "1b3554fa972d1f163af0ec4e23f41a18af426200", "first_seen": 1797952916.216695, "company": "Cato Networks", "title": "IT Support Specialist"}
+{"uid": "9a9692e2e52297deb8ee76848e086037ca19906d", "first_seen": 1797952916.2167535, "company": "Cato Networks", "title": "Regional Sales Director"}
+{"uid": "1222483f6009a8757779cea8b6a296c163755041", "first_seen": 1797952916.2168324, "company": "CLEAR - Corporate", "title": "BDR Manager"}
+{"uid": "c4ac00a5eaead8a55f70e636a36307fef9e23714", "first_seen": 1797952916.2170656, "company": "Clutch Technologies Inc.", "title": "Senior Manager, Production Development Engineering"}
+{"uid": "f9e4fc3250b923d27d31966fed0cbc4b8486071b", "first_seen": 1797952916.2175076, "company": "Tenable, Inc.", "title": "Territory Account Manager"}
+{"uid": "412ae85385c100df6a13a4fd75a90b612b3b04b6", "first_seen": 1797952916.2179868, "company": "JFrog", "title": "Strategic Account Executive, New Logo"}
+{"uid": "4500a6dcbba06d108fe71f075be107476703d480", "first_seen": 1797952916.21799, "company": "JFrog", "title": "Strategic Account Executive, New Logo"}
+{"uid": "5a0e48c6ee6d77ffe669c7c80ae23c253a972513", "first_seen": 1797952916.2182956, "company": "NICE", "title": "Senior AI Solution Strategist, Customer Experience"}
+{"uid": "4e71eb4a8cb5a01daf226f57b8d89686e3dba4e1", "first_seen": 1797952916.2183, "company": "NICE", "title": "Senior Automation Engineer"}
+{"uid": "304f1d7eee46877d45120bf2e17a83ecdbc4e362", "first_seen": 1797952916.2183623, "company": "NICE", "title": "Senior Sales Enablement Manager"}
+{"uid": "76c8d5f781275c130686390a64221164d835fc40", "first_seen": 1797952916.218519, "company": "Nucleus Global", "title": "Medical Writer"}
+{"uid": "763603bd9fd936ebf103bd8e8c077571f7926451", "first_seen": 1797952916.218542, "company": "Nucleus Global", "title": "Senior Medical Writer"}
+{"uid": "bd878858e035b3d20555e2e843893e6362c50d6b", "first_seen": 1797952916.2186644, "company": "Payoneer", "title": "Customer Care Specialist (JP-Speaking)"}
+{"uid": "ac87ea64b51445f34ecc9d3ef28d10371fcfbe7a", "first_seen": 1797952916.2189343, "company": "SafeBreach", "title": "Backend Engineer - Core Platform"}
+{"uid": "eaf3f4f0d6830bc30e95ec76dc8832ed9337e271", "first_seen": 1797952916.2189372, "company": "SafeBreach", "title": "Backend Software Engineer - Cloud & AI Agent Team"}
+{"uid": "edb51253cfd80960873743147892a7e670f6cb60", "first_seen": 1797952916.2189415, "company": "SafeBreach", "title": "LLM Infrastructure Engineer"}
+{"uid": "978c651e7ea38c0734e1dc4fd16d4db7cd9814f2", "first_seen": 1797952916.2196789, "company": "Via", "title": "Senior Mobility Consultant "}
+{"uid": "49d2b72cb6d6499d04543d5aed119503cb913b4d", "first_seen": 1797952916.2200162, "company": "Yotpo", "title": "Senior Talent Acquisition Partner, GTM"}
+{"uid": "fac33f5d0552f5fb5f0761744078e9a5d6e8707d", "first_seen": 1797952916.220019, "company": "Yotpo", "title": "Senior Talent Acquisition Partner, GTM"}
+{"uid": "52e8a128e161c9e896f3236c88431797978fa330", "first_seen": 1797952916.2201571, "company": "Zscaler", "title": "Manager, Sales Compensation"}
+{"uid": "cc7516799a0a39c599a0162308e66dbe4e955328", "first_seen": 1797952916.2202804, "company": "Zscaler", "title": "Sales Account Executive 3 - Majors"}
+{"uid": "d5848d3879ae317dfc65403ad399e20f759207e6", "first_seen": 1797952916.220673, "company": "Cloudinary", "title": "Channel Account Manager"}
+{"uid": "4279548395435bf00537002ea0ef041799e4fd26", "first_seen": 1797952916.2207284, "company": "Houzz", "title": "Customer Growth Manager"}
+{"uid": "c73cef503539e5e40716abf923990fb9ed7e01a6", "first_seen": 1797952916.2210639, "company": "Check Point Software Technologies", "title": "SOC Analyst"}
+{"uid": "41432ab84f2f7f535fef6b4a4eeda5cc3bad5471", "first_seen": 1797952916.2220802, "company": "Medtronic", "title": "Senior User Experience Engineer"}
+{"uid": "4944264a2a047d939aceca92f4acdf78b56d4f46", "first_seen": 1797952916.2220945, "company": "Medtronic", "title": "Warehouse Operator"}
+{"uid": "6e607f14ae05b563db959f235076bb9083cd784a", "first_seen": 1797952916.222103, "company": "Novartis", "title": "Principal Cyber Defense Technology & Innovation"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1797952916.2474828}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1797952916.2474875}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1797952916.2474911}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1797952916.2474937}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1797952916.247496}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1797952916.247498}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1797952916.247501}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1797952916.247503}
