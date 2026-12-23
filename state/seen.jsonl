@@ -7300,11 +7300,32 @@
 {"uid": "38bbbfa890d5bedc27c70478f6797bc4978baac9", "first_seen": 1798038439.4937937, "company": "TRIGO", "title": "Ingénieur QHSE - H/F"}
 {"uid": "da035b3950eb0dae9a7a7e0ec160990f60fbd62e", "first_seen": 1798038439.4937963, "company": "TRIGO", "title": "Chargé(e) de Développement de l’Activité Formation   "}
 {"uid": "0a2a0381692941a6ae75c4782a7b0de3f2ed7c96", "first_seen": 1798038439.4941285, "company": "Medtronic", "title": "Calibration Technician and Quality Control Inspector"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798038439.5195355}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798038439.519542}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798038439.5195448}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798038439.519548}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798038439.5195503}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798038439.519553}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798038439.5195553}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798038439.5195582}
+{"uid": "cd19e2a8444178d938ed8c6392e29abe08679711", "first_seen": 1798058716.0737836, "company": "Authomize", "title": "Scrum Master"}
+{"uid": "26d52061249ec1bfaa163fac202d6b19977297dd", "first_seen": 1798058716.0739212, "company": "Lemonade", "title": "Licensed Customer Experience Specialist (P&C)"}
+{"uid": "e7d41ad4143eca40aaacc2978f5a63885ee89944", "first_seen": 1798058716.0741143, "company": "Pinecone", "title": "Site Reliability Engineer II"}
+{"uid": "2c5b3484326635cda7afa31e8f95b3d826310e90", "first_seen": 1798058716.0755386, "company": "Upwind Security", "title": "Site Reliability Engineer"}
+{"uid": "aa5eb8961a5526cf682f3f54aa16f7c2fe8ab9c4", "first_seen": 1798058716.076624, "company": "Cortica", "title": "Nurse Practitioner"}
+{"uid": "c6da831f18d53600feb3bb13f8c73030f0ec7740", "first_seen": 1798058716.0770564, "company": "i.AI", "title": "Delivery Manager"}
+{"uid": "cecccfbbb13c7e90937571e84f42feb6b331dd7d", "first_seen": 1798058716.0771024, "company": "Island", "title": "Technical Account Manager"}
+{"uid": "7ee4551dadb3af30c3b0109e50d31cdeed962baa", "first_seen": 1798058716.0773075, "company": "New Relic", "title": "Account Executive - Enterprise Sales (Greenfield)"}
+{"uid": "2424342a3a15037d36399633c7b036d647320dff", "first_seen": 1798058716.077352, "company": "New Relic", "title": "Senior Privacy Counsel"}
+{"uid": "3d90ef2edd5c01f62e3d617e9f6492f8eeac7fc5", "first_seen": 1798058716.0773814, "company": "NICE", "title": "Account Executive"}
+{"uid": "950c2d0adfc9ada98e34f7680f00ec29cb36e6fc", "first_seen": 1798058716.0781472, "company": "Riskified", "title": "Revenue Strategy Analyst"}
+{"uid": "092dc4140359ffcdd67f0c2f4bbe52c82b073626", "first_seen": 1798058716.0781846, "company": "SafeBreach", "title": "QA Engineer"}
+{"uid": "e1f796b1acdc7841e3f8f9d002e9d074b6720832", "first_seen": 1798058716.0786743, "company": "Via", "title": "Business Development Working Student (German-speaking)"}
+{"uid": "00413669aa7653cf1398cd6ba81ad79d03579cb5", "first_seen": 1798058716.0802598, "company": "Check Point Software Technologies", "title": "Strategic Account Executive"}
+{"uid": "79d9ad8d63ca4a1afff237bb5b0cf297d9414a9e", "first_seen": 1798058716.080263, "company": "Check Point Software Technologies", "title": "Sales Executive, Healthcare"}
+{"uid": "ef4514b9ef4d471216ec7003df8f1343b843d2aa", "first_seen": 1798058716.0802655, "company": "Check Point Software Technologies", "title": "Sales Executive, Healthcare"}
+{"uid": "d9671828014f800eeb012fb5ff97135c872c1461", "first_seen": 1798058716.0812721, "company": "Marvell", "title": "Hardware Board Design Senior Staff Engineer"}
+{"uid": "f9ba568fd7468dc6db5d07d3453db66193e00971", "first_seen": 1798058716.0812757, "company": "Marvell", "title": "Package Layout Senior Principal Engineer"}
+{"uid": "aa1866230de0c4f7ae8d644916dad62c8056aac9", "first_seen": 1798058716.0812783, "company": "Marvell", "title": "Signal Integrity Principal Engineer"}
+{"uid": "ced3c7398a46814f5c22df75332b15bd209ac112", "first_seen": 1798058716.081283, "company": "Marvell", "title": "Principal Engineer, Physical Design"}
+{"uid": "3096ffe118b7989d6edc383d0f42444e4ccd28d4", "first_seen": 1798058716.081286, "company": "Marvell", "title": "AI engineer intern"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798058716.1060336}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798058716.1060386}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798058716.106042}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798058716.106044}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798058716.1060464}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798058716.1060495}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798058716.1060522}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798058716.1060543}
