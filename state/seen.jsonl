@@ -7321,11 +7321,18 @@
 {"uid": "aa1866230de0c4f7ae8d644916dad62c8056aac9", "first_seen": 1798058716.0812783, "company": "Marvell", "title": "Signal Integrity Principal Engineer"}
 {"uid": "ced3c7398a46814f5c22df75332b15bd209ac112", "first_seen": 1798058716.081283, "company": "Marvell", "title": "Principal Engineer, Physical Design"}
 {"uid": "3096ffe118b7989d6edc383d0f42444e4ccd28d4", "first_seen": 1798058716.081286, "company": "Marvell", "title": "AI engineer intern"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798058716.1060336}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798058716.1060386}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798058716.106042}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798058716.106044}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798058716.1060464}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798058716.1060495}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798058716.1060522}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798058716.1060543}
+{"uid": "701890844eb370fe70c2161fa5bb35fd59d91a33", "first_seen": 1798073907.0949726, "company": "Authomize", "title": "Senior Corporate Counsel"}
+{"uid": "b1849e9d9be0e306171959cc6556ca10e62fd97a", "first_seen": 1798073907.095711, "company": "Webflow Israel", "title": "Enterprise Account Executive - West"}
+{"uid": "7f00f776a1f202d7991244ae61c0649791d7bba2", "first_seen": 1798073907.096533, "company": "Upwind Security", "title": "Field CTO"}
+{"uid": "206422e502b152d05a7d0b81e70c93971e5d0062", "first_seen": 1798073907.0968626, "company": "BigID", "title": "Regional Sales Manager"}
+{"uid": "15e07f22f0f581d96191ff8370f56a133f695905", "first_seen": 1798073907.0984952, "company": "Oasis Physical Therapy", "title": "Physical Therapist Assistant "}
+{"uid": "b03ebc38605deb535242b65764b74a72f024adda", "first_seen": 1798073907.0984976, "company": "Oasis Physical Therapy", "title": "Physical Therapist Assistant "}
+{"uid": "70cb47977c4e0f82079ab45b068c26d71f296fae", "first_seen": 1798073907.0990493, "company": "Taboola", "title": "Business Operations Manager"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798073907.1225598}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798073907.1225638}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798073907.1225665}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798073907.1225684}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798073907.1225705}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798073907.122573}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798073907.1225748}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798073907.1225774}
