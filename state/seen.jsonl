@@ -7413,12 +7413,37 @@
 {"uid": "53a1d27838b9a777cfd2857b63cef48c3c505afc", "first_seen": 1798434181.9234698, "company": "JFrog", "title": "Account Executive"}
 {"uid": "acb45391c0b4a801ec4c9089899d4eef689fe2c1", "first_seen": 1798434181.9236078, "company": "JFrog", "title": "Software Engineer (Java/Go)"}
 {"uid": "eae23b0e81bc3d63e6ad5a579234df6479e9f234", "first_seen": 1798434181.928867, "company": "NVIDIA", "title": "AI Storage Software Architect"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798434181.957466}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798434181.9574723}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798434181.9574757}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798434181.9574788}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798434181.9574814}
-{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798434181.9574842}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798434181.9574876}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798434181.95749}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798434181.9574926}
+{"uid": "7dd7c7c8469644371852a9bf7297d34c7d4911a7", "first_seen": 1798466779.8200872, "company": "Finout", "title": "Senior AI Full Stack Engineer"}
+{"uid": "86c782d6a4d377d3bbe5b7663bc31802e8c865ca", "first_seen": 1798466779.8208401, "company": "Ceragon", "title": "Junior Verification & Validation Engineer"}
+{"uid": "fde865367c7a3ebeb98e1414845ae5a39a6f1abd", "first_seen": 1798466779.820874, "company": "Checkmarx", "title": "Project Manager & Operation- CISO Office"}
+{"uid": "b792389a33a217e5eb65f287fa6d4c84e2e15b85", "first_seen": 1798466779.8208945, "company": "Cognyte", "title": "Backend Engineer Senior (C++ Developer)"}
+{"uid": "06678c2b703168cc134ca640ab0d04b2a79a4247", "first_seen": 1798466779.820942, "company": "Cognyte", "title": "Technical Infrastructure Team Lead"}
+{"uid": "8dbcdad1834a42be7010d66df08acf3161f36656", "first_seen": 1798466779.8214447, "company": "Silverfort", "title": "Sales Engineer"}
+{"uid": "c48a36bd67d94fd902f76b3dfc96eddc51583bb7", "first_seen": 1798466779.8214476, "company": "Silverfort", "title": "Sales Engineer"}
+{"uid": "5fd3f805bc3d3fe9445d7bbe8965c846bbc3db43", "first_seen": 1798466779.8220718, "company": "Cato Networks", "title": "Senior Software Engineer"}
+{"uid": "474e062191eda6e52022b91d2cadff538f4d24a6", "first_seen": 1798466779.8225982, "company": "Cymulate", "title": "Technical Account Manager"}
+{"uid": "97b32aed823489a19b9111fce1fb93703c439325", "first_seen": 1798466779.8229558, "company": "JFrog", "title": "Backend Engineer (Java)"}
+{"uid": "d1b437eaf82da5a4ce4b67de770eb85959061dfc", "first_seen": 1798466779.8229878, "company": "JFrog", "title": "Full Stack Engineer"}
+{"uid": "cd93305ed86f44992b9e7c7c9952e9e945edbbb1", "first_seen": 1798466779.8230603, "company": "JFrog", "title": "SOX Analyst (Maternity Leave Replacement)"}
+{"uid": "abb749006a440d6cba61005ddc8ddc3f2ac7ea3c", "first_seen": 1798466779.8231688, "company": "New Relic", "title": "Senior Software Engineer - Networking"}
+{"uid": "93e20d9ec02739a93841fd7c2836acc07f68e8e9", "first_seen": 1798466779.8233778, "company": "NICE", "title": "Senior Software Engineer, CX"}
+{"uid": "11c2ae064e27766d2bd13952b52b38b8dee88c78", "first_seen": 1798466779.8234088, "company": "NICE", "title": "Solutions Architect"}
+{"uid": "dd5db7d78889845078fef6d2c627053f9b4c8f7c", "first_seen": 1798466779.823437, "company": "NICE", "title": "Workforce Real-Time Analyst"}
+{"uid": "804fb8e537fdda367dc37ecaba9b89cf81fff52c", "first_seen": 1798466779.8253162, "company": "Cloudinary", "title": "Senior Data Analyst, GTM"}
+{"uid": "6391e5a847a88257072bddf444c15c9435f7cdc3", "first_seen": 1798466779.8256326, "company": "Check Point Software Technologies", "title": "Marketing Operations Manager"}
+{"uid": "17ace3ba46a982df5e137d33de16d712c5b10bee", "first_seen": 1798466779.825635, "company": "Check Point Software Technologies", "title": "Professional Services Consultant"}
+{"uid": "1d5dded6b1efd3005d59b5e7f024cd1f6418d12e", "first_seen": 1798466779.8256376, "company": "Check Point Software Technologies", "title": "Security Engineer"}
+{"uid": "6b526b7e52b4fc80a48697ba19300ce05a0ccf21", "first_seen": 1798466779.82564, "company": "Check Point Software Technologies", "title": "Channel Manager"}
+{"uid": "12c37d61c80b69aae75ffd2a6f44f456c4640c5d", "first_seen": 1798466779.8256423, "company": "Check Point Software Technologies", "title": "Group Manager- Data Security"}
+{"uid": "bfb1188731b8f2e4757b35acf3406ba67d08ce8b", "first_seen": 1798466779.8256445, "company": "Check Point Software Technologies", "title": "Territory Manager"}
+{"uid": "4ec578239c3ad2b5532a170985d6347e9c27045e", "first_seen": 1798466779.8256466, "company": "Check Point Software Technologies", "title": "Professional Services Consultant "}
+{"uid": "d8fa865cfecf4860bbf7d78181069389293fbecd", "first_seen": 1798466779.8262339, "company": "TRIGO", "title": "Chef d'équipe de production - H/F"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798466779.8476632}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798466779.8476672}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798466779.8476696}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798466779.8476715}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798466779.847674}
+{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798466779.8476758}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798466779.8476782}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798466779.8476803}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798466779.8476822}
