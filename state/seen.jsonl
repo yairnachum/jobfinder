@@ -7527,12 +7527,33 @@
 {"uid": "7e54f86b4caa8585d3daef69b09e9fea253364b4", "first_seen": 1798597899.9200492, "company": "Gong.io", "title": "Commercial Account Executive - Industry Expansion"}
 {"uid": "05da5357fd07fe41aff684c8a988e9a76c2f967e", "first_seen": 1798597899.921746, "company": "Torq", "title": "Major Accounts Regional Sales Manager - Morristown/Morris County"}
 {"uid": "e0e50616845b9005ec3368b70bc7e2a184b72c95", "first_seen": 1798597899.9217567, "company": "Torq", "title": "Named Accounts Regional Sales Manager - Piedmont Atlantic Region"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798597899.9494135}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798597899.9494176}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798597899.9494202}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798597899.9494226}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798597899.949425}
-{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798597899.9494271}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798597899.9494298}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798597899.9494321}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798597899.9494343}
+{"uid": "62cff49ec94c1db9266696073e42f51522ebb6d2", "first_seen": 1798624053.525165, "company": "Checkmarx", "title": "Senior Security Researcher"}
+{"uid": "e8bb68a41882115eb2ae33aa6bebf70e194f4cda", "first_seen": 1798624053.5252945, "company": "Earnix", "title": "AI Security Specialist"}
+{"uid": "ec202f3fdd05097da44f31f718d0a59f704885a6", "first_seen": 1798624053.5255919, "company": "OX Security", "title": "Senior Backend engineer - OX Code"}
+{"uid": "0d3081172451e3af7cf5e086640a0c32783e5b72", "first_seen": 1798624053.5255957, "company": "OX Security", "title": "Senior Backend engineer - OX Code"}
+{"uid": "573af60367c05882ce548c71ed65248963fc7709", "first_seen": 1798624053.5264728, "company": "Axonius", "title": "Senior Product Manager"}
+{"uid": "59db4b63d6231d1bd5dd993e432f7f6d6f04b986", "first_seen": 1798624053.5272946, "company": "Connecteam", "title": "Sales Development Representative"}
+{"uid": "a6d786894db43807a70b4004f5f8809b8b5b8c72", "first_seen": 1798624053.5276246, "company": "Forter", "title": "Decision Scientist"}
+{"uid": "10884f5f6cfaa715d257ecfad74903dc65e6e810", "first_seen": 1798624053.5280097, "company": "JFrog", "title": "Director, Commercial Accounts, EMEA"}
+{"uid": "cf384a6adb9785ab67561cb87e35cc45ff2278ca", "first_seen": 1798624053.5280237, "company": "JFrog", "title": "Director - Operations, Travel, Facilities & Real Estate (IND & APAC)"}
+{"uid": "27b6a24d504364eb963bb024689ad0fba3f64ec5", "first_seen": 1798624053.5281177, "company": "JFrog", "title": "Senior Solutions Engineer"}
+{"uid": "a545f246bf7bb88dc54bc586ba42cf3d3f4d8783", "first_seen": 1798624053.528642, "company": "NICE", "title": "Specialist Software Engineer, CX"}
+{"uid": "0b59b5d27d88c229aa98792933ac3aea853d9eff", "first_seen": 1798624053.5293067, "company": "Similarweb", "title": "Customer Success Manager, Enterprise (INSEA)"}
+{"uid": "00edc93e80038dddb4545644ee7a608fb9b8120c", "first_seen": 1798624053.5305526, "company": "Zscaler", "title": "Assistant Manager, Order Processing"}
+{"uid": "a3e8444840396bd06eb56d0d0ad8ed0d5fbd958a", "first_seen": 1798624053.530597, "company": "Zscaler", "title": "Implementation Engineer, SecOps (Exposure Management)"}
+{"uid": "209e9a1f6c7377e54244b321f9673e255b586291", "first_seen": 1798624053.530606, "company": "Zscaler", "title": "Manager, Implementation Engineering - SecOps & Data Security "}
+{"uid": "542cb33775442966ad13d3ecb52cb10d86d30159", "first_seen": 1798624053.5308044, "company": "Zscaler", "title": "Senior Financial Representative, Order Processing"}
+{"uid": "022cc82bbc597d0b451a1e09ade9708a66ff51c4", "first_seen": 1798624053.5308073, "company": "Zscaler", "title": "Senior Financial Representative, Order Processing"}
+{"uid": "3932ba0412e807570335da3f9cd98ef008ef151a", "first_seen": 1798624053.5316086, "company": "Check Point Software Technologies", "title": "Sales Engineer"}
+{"uid": "e8fb16b93df38b4988fa577a4d71f30fe6d630d1", "first_seen": 1798624053.5316117, "company": "Check Point Software Technologies", "title": "Senior Software Developer - Private Cloud Security & Licensing"}
+{"uid": "0a0d6c37a04c2d913242ccece6ddeab0a06fdcf8", "first_seen": 1798624053.5323973, "company": "TRIGO", "title": "Chef d'équipe de production 2*8 - H/F"}
+{"uid": "c623c2ed3b0109d3bee0b5412261317686869a79", "first_seen": 1798624053.5324004, "company": "TRIGO", "title": "Chef d'équipe de production 2*8 - H/F"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798624053.560947}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798624053.560952}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798624053.5609553}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798624053.560958}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798624053.5609605}
+{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798624053.5609636}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798624053.560967}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798624053.5609696}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798624053.5609725}
