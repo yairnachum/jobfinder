@@ -7574,12 +7574,27 @@
 {"uid": "4371ebd31aa3e3730bb0bc44e46e4bdba1a10686", "first_seen": 1798651882.9018655, "company": "Check Point Software Technologies", "title": "Distribution Manager"}
 {"uid": "accb62c90c0c7470a7fdaca354b5f75037e54612", "first_seen": 1798651882.9018683, "company": "Check Point Software Technologies", "title": "Major Account Manager"}
 {"uid": "699af87dc445a3ff1afcc6bd75003aec0f653ca6", "first_seen": 1798651882.9026718, "company": "TRIGO", "title": "Automotive Quality Inspectors"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798651882.9351175}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798651882.9351227}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798651882.9351263}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798651882.9351294}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798651882.9351323}
-{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798651882.9351356}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798651882.9351385}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798651882.9351413}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798651882.9351444}
+{"uid": "cb6d6deb57511dbac5c10c9ba7b471ad4f9a1819", "first_seen": 1798671491.108307, "company": "Redis", "title": "Principal Technical Enablement Manager"}
+{"uid": "47e88a160bc2c488f0575b815dd4757b549f4fd9", "first_seen": 1798671491.1087363, "company": "AI21", "title": "VP of Go-To-Market"}
+{"uid": "9031999e10325dfbf94eb6f03ace4323fc19baf6", "first_seen": 1798671491.1098287, "company": "Bringg", "title": "Solution Architect"}
+{"uid": "a04290ea5908678739c50e6edd926ea4b48840b1", "first_seen": 1798671491.1106703, "company": "Gong.io", "title": "Enterprise Revenue Architect (CSM) - Industry Expansion "}
+{"uid": "75861877aea51d7d6c9f1394679a36ff9dd6ee08", "first_seen": 1798671491.1108024, "company": "i.AI", "title": "Senior Delivery Manager"}
+{"uid": "721e76b10707a56f5383c5443ea8513b6be739a7", "first_seen": 1798671491.1110451, "company": "New Relic", "title": "Director, Product Marketing - Observability"}
+{"uid": "813f937e46d495e4809134708246d635cca6fc95", "first_seen": 1798671491.1113844, "company": "Nozomi Networks", "title": "Senior Site Reliability Engineer"}
+{"uid": "802965962a4e16b80da960b442fd8eb8ac4a5c81", "first_seen": 1798671491.1125712, "company": "Wiz, Inc.", "title": "Federal Account Executive, DoD"}
+{"uid": "6c51bb59775239ce72712fa6531091e767def54e", "first_seen": 1798671491.112694, "company": "Zscaler", "title": "Account Executive, Commercial - Private Equity"}
+{"uid": "cfaa4147c5e0983f8d7bd479b2cf33f602db5b9e", "first_seen": 1798671491.112911, "company": "Zscaler", "title": "Senior Director, CTO/CIO Healthcare West"}
+{"uid": "81b3742513ac904fb643b0c35ae66280783d66d0", "first_seen": 1798671491.1131918, "company": "Cloudinary", "title": "Customer Success Manager, Enterprise Accounts"}
+{"uid": "583992b8de36a15356d73121cf9eadf785706d23", "first_seen": 1798671491.113512, "company": "Check Point Software Technologies", "title": "Country Manager, North LATAM, Central America, Caribbean"}
+{"uid": "b2870eceb400ae190841ac7e7440b2c41d92d634", "first_seen": 1798671491.1135142, "company": "Check Point Software Technologies", "title": "Regional Architect"}
+{"uid": "e79adc753c5f4398ce26ed18f7addb53344e25d9", "first_seen": 1798671491.1135166, "company": "Check Point Software Technologies", "title": "Regional Architect"}
+{"uid": "a5bfdf81b7e3cf9f774de0cf34bd6fc8f3a37efc", "first_seen": 1798671491.113519, "company": "Check Point Software Technologies", "title": "Regional Architect"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798671491.1361368}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798671491.1361406}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798671491.1361427}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798671491.1361449}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798671491.136147}
+{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798671491.1361487}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798671491.136151}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798671491.1361527}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798671491.136155}
