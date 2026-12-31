@@ -7590,12 +7590,20 @@
 {"uid": "e79adc753c5f4398ce26ed18f7addb53344e25d9", "first_seen": 1798671491.1135166, "company": "Check Point Software Technologies", "title": "Regional Architect"}
 {"uid": "a5bfdf81b7e3cf9f774de0cf34bd6fc8f3a37efc", "first_seen": 1798671491.113519, "company": "Check Point Software Technologies", "title": "Regional Architect"}
 {"uid": "aa318148f9200ae88a5ad55eca01ecb49fd4d9c9", "first_seen": 1798687798.558098, "company": "Forter", "title": "Decision Analyst"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798687798.5924683}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798687798.5924747}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798687798.592478}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798687798.5924807}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798687798.592484}
-{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798687798.5924869}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798687798.5924897}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798687798.5924926}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798687798.5924957}
+{"uid": "6a0c5c16dc9fb4d90ebdb9a235065c59ff522fd9", "first_seen": 1798716611.7097983, "company": "Lemonade", "title": "Senior Product Data Analyst"}
+{"uid": "08f2539603f9da072b4f3b3fde87aa7295faf755", "first_seen": 1798716611.710436, "company": "Ceragon", "title": "Director - Sourcing & Procurement (Contract Manufacturing)"}
+{"uid": "3e19c712eadc866ae09242ab62e3ab3452a4d759", "first_seen": 1798716611.7106376, "company": "Earnix", "title": "Senior Backend Engineer"}
+{"uid": "e56eaec516b05c1c70e828ffd51523a7d138ec95", "first_seen": 1798716611.7111633, "company": "Tailor Brands", "title": "Business Analyst"}
+{"uid": "d808bfa87c7a32ca60beb279733eb320935bd570", "first_seen": 1798716611.7114756, "company": "Aidoc", "title": "Strategic Finance Business Partner"}
+{"uid": "0dbf7f99eda1bb4f87ee8ec36a7f8bff64f781d7", "first_seen": 1798716611.7128506, "company": "JFrog", "title": "Account Executive"}
+{"uid": "08c9b0d8e7bf9605bfd33f50a078e8d6819a1585", "first_seen": 1798716611.7148206, "company": "Wiz, Inc.", "title": "Application Engineering Lead"}
+{"uid": "6a9313f365e5f926226e7617318630ec2af338bc", "first_seen": 1798716611.7159584, "company": "Check Point Software Technologies", "title": "Distribution Manager"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798716611.742756}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798716611.742761}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798716611.742764}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798716611.7427666}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798716611.7427695}
+{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798716611.7427719}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798716611.7427745}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798716611.7427769}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798716611.7427793}
