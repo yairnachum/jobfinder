@@ -7598,12 +7598,33 @@
 {"uid": "0dbf7f99eda1bb4f87ee8ec36a7f8bff64f781d7", "first_seen": 1798716611.7128506, "company": "JFrog", "title": "Account Executive"}
 {"uid": "08c9b0d8e7bf9605bfd33f50a078e8d6819a1585", "first_seen": 1798716611.7148206, "company": "Wiz, Inc.", "title": "Application Engineering Lead"}
 {"uid": "6a9313f365e5f926226e7617318630ec2af338bc", "first_seen": 1798716611.7159584, "company": "Check Point Software Technologies", "title": "Distribution Manager"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798716611.742756}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798716611.742761}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798716611.742764}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798716611.7427666}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798716611.7427695}
-{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798716611.7427719}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798716611.7427745}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798716611.7427769}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798716611.7427793}
+{"uid": "fcc9319f0eef31efa4c7a48bf621a2944b146cfc", "first_seen": 1798743571.9514582, "company": "Authomize", "title": "Security Operations Analyst"}
+{"uid": "a2b7e3c8ad4e1b3932ac721190da81aa15a43497", "first_seen": 1798743571.9519114, "company": "Redis", "title": "Site Reliability Engineer "}
+{"uid": "22260c2a3178cd5c6e42425b6a3f520400c71637", "first_seen": 1798743571.9521396, "company": "Snyk", "title": "Account Director "}
+{"uid": "e9d0cb8e4eb7d54c09b947d01b66bfdb0b312f8f", "first_seen": 1798743571.9522202, "company": "Snyk", "title": "Account Director "}
+{"uid": "a29b514e1fe25f2344af4a6860d284034abe186f", "first_seen": 1798743571.953008, "company": "Navina", "title": "Implementation Engineer Team Lead"}
+{"uid": "3c000fb242114fcb08ac415048e7b4797d712a66", "first_seen": 1798743571.9530928, "company": "OX Security", "title": "SVP Global Customer Organization"}
+{"uid": "196ac3cd09e152d63f3efb227f9cc4ae7c8d2676", "first_seen": 1798743571.9531455, "company": "Pentera", "title": "Regional Sales Manager UK/I"}
+{"uid": "06735bee8d80242812020fdc2abb4b76baf9df78", "first_seen": 1798743571.9535553, "company": "Upwind Security", "title": "Enterprise Account Executive - Chile"}
+{"uid": "72616f6d8870cc919860d8b256928b7f91d6ac2b", "first_seen": 1798743571.9535666, "company": "Upwind Security", "title": "Enterprise Account Executive - Mexico"}
+{"uid": "fec7b03d3a94353a86b044b8867c71b248bbb0cc", "first_seen": 1798743571.9538453, "company": "Aidoc", "title": "Senior Engineering Manager"}
+{"uid": "d5bb63c260322040e7a0d6efbb84b9ede2476202", "first_seen": 1798743571.9538758, "company": "Apiiro", "title": "Legal Counsel (Commercial) -  Maternity Leave Cover (Part-time)"}
+{"uid": "eeda54e04ae500efbc5da7b1e65f8d16064aefeb", "first_seen": 1798743571.9545636, "company": "Clutch Technologies Inc.", "title": "Lead, Growth Strategy & Analytics"}
+{"uid": "6b832e3911dab696c545ab86540878b87437a53f", "first_seen": 1798743571.9557176, "company": "JFrog", "title": "Senior Software Engineer"}
+{"uid": "57bcf76350bcbf22422f77b444a6e89f741f5580", "first_seen": 1798743571.9557986, "company": "JFrog", "title": "Vulnerability Researcher"}
+{"uid": "7bc408d7d94a06004b329d60ee54dc5113753982", "first_seen": 1798743571.9559271, "company": "NICE", "title": "Account Executive"}
+{"uid": "c6c4790fd8d6d08ab1d0260c0f950d821a18bc18", "first_seen": 1798743571.956883, "company": "Riskified", "title": "Analytics Engineer "}
+{"uid": "e9afbc9b4c1d13d991ac8b40ad943fe86b895054", "first_seen": 1798743571.9589396, "company": "Zscaler", "title": "Sr. Staff Software Development Engineer - API & Cloud Platform "}
+{"uid": "6825627db80bc147a74ea555867e90e2ffa7ac2e", "first_seen": 1798743571.9596198, "company": "Check Point Software Technologies", "title": "Network QA Engineer"}
+{"uid": "514ccba39b56d5de9a883e60e149ec18585da4b8", "first_seen": 1798743571.959623, "company": "Check Point Software Technologies", "title": "Customer Success Manager-Exposure Management- IL Region "}
+{"uid": "7bea7ece4eb5ef1144d3304d05f40dc6dd0cc56e", "first_seen": 1798743571.9604359, "company": "TRIGO", "title": "Quality Operations Manager"}
+{"uid": "47718967f207c41ced15c30fe0bd0dc9e1cf27af", "first_seen": 1798743571.9604394, "company": "TRIGO", "title": "Flying Doctor - Bretagne Pays-de-Loire - H/F"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798743571.9912748}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798743571.9912798}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798743571.9912834}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798743571.9912863}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798743571.9912891}
+{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798743571.991292}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798743571.9913015}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798743571.9913049}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798743571.9913077}
