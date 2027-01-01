@@ -7621,12 +7621,13 @@
 {"uid": "47718967f207c41ced15c30fe0bd0dc9e1cf27af", "first_seen": 1798743571.9604394, "company": "TRIGO", "title": "Flying Doctor - Bretagne Pays-de-Loire - H/F"}
 {"uid": "d9e5342289717c00e3505b9fdf0471d6e895ce83", "first_seen": 1798762271.7105727, "company": "Scribe Security", "title": "Account Based Marketing (ABM) Specialist"}
 {"uid": "a4a132dc7e98b03a23aa556d9d65ec021d59a018", "first_seen": 1798762271.717872, "company": "Check Point Software Technologies", "title": "Territory Manager"}
-{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798762271.7474008}
-{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798762271.7474077}
-{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798762271.747412}
-{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798762271.7474146}
-{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798762271.7474177}
-{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798762271.7474208}
-{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798762271.7474244}
-{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798762271.7474272}
-{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798762271.74743}
+{"uid": "7a0a0f3a255e3c985cd38521f4b0f19ea604bbb2", "first_seen": 1798786652.0042276, "company": "NVIDIA", "title": "Manager, AI Software Acceleration"}
+{"uid": "pending:1896ec7c6b4aaabdb9e9094b03832cd4c6a5b250", "first_seen": 1798786652.0369194}
+{"uid": "pending:27bbc1ca5ca56e5c27b138a1d942cbc5b4f14b4e", "first_seen": 1798786652.0369265}
+{"uid": "pending:3cee93f4638850477b9cb1326d026b661076340c", "first_seen": 1798786652.0369308}
+{"uid": "pending:52925e23ef8cec0e18a22c1330edbfa5632859fd", "first_seen": 1798786652.036934}
+{"uid": "pending:5b66d404725ef5a42611862cb7d9e0f176342215", "first_seen": 1798786652.0369368}
+{"uid": "pending:71ba80bd28525ce26a52864c22f1770e10767704", "first_seen": 1798786652.03694}
+{"uid": "pending:a0ff27a9b230242d86845f407b84eca5e7546378", "first_seen": 1798786652.0369434}
+{"uid": "pending:a8b02f3be20f78557ca1b792639938c18d7aa30a", "first_seen": 1798786652.0369484}
+{"uid": "pending:e85da4feafebf03a776a7156f185b2ab84935692", "first_seen": 1798786652.0369606}
